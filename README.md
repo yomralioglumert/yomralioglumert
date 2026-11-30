@@ -37,9 +37,9 @@ mission: Engineering the Future
 
 <img src="assets/mission-1.svg" width="100%" alt="Hill Valley — multi-agent orchestration, in development" />
 
-<img src="assets/mission-2.svg" width="100%" alt="PostgresDiffInspector — schema comparison" />
+<a href="https://github.com/yomralioglumert/PostgresDiffInspector"><img src="assets/mission-2.svg" width="100%" alt="PostgresDiffInspector — schema comparison" /></a>
 
-<img src="assets/mission-3.svg" width="100%" alt="ParallelScp — parallel file transfer" />
+<a href="https://github.com/yomralioglumert/ParallelScp"><img src="assets/mission-3.svg" width="100%" alt="ParallelScp — parallel file transfer" /></a>
 
 ## 05 / TELEMETRY
 
