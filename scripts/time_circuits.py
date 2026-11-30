@@ -18,10 +18,10 @@ def digits(value,x,y,w,color):
     return ''.join(out)
 for i,(label,*vals,color) in enumerate(rows):
  y=22+i*103
- s.append(f'<g font-family="monospace"><rect x="22" y="{y}" width="756" height="94" rx="6" fill="#131a21" stroke="#354354"/>')
+ s.append(f'<g font-family="monospace"><rect x="22" y="{y}" width="756" height="94" rx="6" fill="#1b2530" stroke="#526477"/>')
  for x,w,heading,val in zip([42,166,246,418,526,644],[112,68,152,96,96,108],['MONTH','DAY','YEAR','HOUR','MIN','AM/PM'],vals):
-  s.append(f'<text x="{x+w/2}" y="{y+14}" text-anchor="middle" font-size="10" fill="#adb9c8">{heading}</text><rect x="{x}" y="{y+20}" width="{w}" height="43" rx="4" fill="#04070a"/>')
-  s.append(digits(val,x,y+24,w,color) if val.isdigit() else f'<text x="{x+w/2}" y="{y+52}" text-anchor="middle" font-size="27" font-weight="bold" fill="{color}">{escape(val)}</text>')
- s.append(f'<text x="400" y="{y+84}" text-anchor="middle" font-size="12" letter-spacing="3" fill="{color}">{label}</text></g>')
+  s.append(f'<text x="{x+w/2}" y="{y+14}" text-anchor="middle" font-size="12" fill="#c2cbd6">{heading}</text><rect x="{x}" y="{y+20}" width="{w}" height="43" rx="4" fill="#030609"/>')
+  s.append(digits(val,x,y+24,w,color) if val.isdigit() else f'<text x="{x+w/2}" y="{y+52}" text-anchor="middle" font-size="30" font-weight="bold" fill="{color}">{escape(val)}</text>')
+ s.append(f'<text x="400" y="{y+84}" text-anchor="middle" font-size="14" letter-spacing="3" fill="{color}">{label}</text></g>')
 s.append('</svg>')
 Path(__file__).resolve().parents[1].joinpath('assets/time-circuits.svg').write_text('\n'.join(s))
